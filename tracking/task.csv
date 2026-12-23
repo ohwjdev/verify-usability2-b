@@ -7,3 +7,11 @@ P0003,,sources/piece-01/score.mei,staff-layout,,,P0002
 P0003,S0001,sources/piece-01/score.mei,staff-layout,,,
 P0004,,sources/piece-01/score.mei,staff-naming,,,P0003
 P0004,S0001,sources/piece-01/score.mei,staff-naming,,,
+P0005,,sources/piece-01/score.mei,repeats,,,P0002
+P0005,S0001,sources/piece-01/score.mei,repeats,,,
+P0006,,sources/piece-01/score.mei,scoredef,,,P0004
+P0006,S0001,sources/piece-01/score.mei,scoredef,,,
+T0001,,sources/piece-01/score.mei,segment-mdiv-1,,,P0005 P0006
+T0001,S0001,sources/piece-01/score.mei,segment-mdiv-1,,,
+T0002,,sources/piece-01/score.mei,segment-mdiv-2,,,P0005 P0006
+T0002,S0001,sources/piece-01/score.mei,segment-mdiv-2,,,
