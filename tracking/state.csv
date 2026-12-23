@@ -12,6 +12,6 @@ P0005,S0001,completed,,,pass|297915765|2026-12-23T21:40:34.307Z
 P0006,,completed,297915765,2026-12-23T21:38:06.209Z,
 P0006,S0001,completed,,,pass|297915765|2026-12-23T21:38:53.886Z
 T0001,,validation_required,297915765,2026-12-23T21:41:56.459Z,
-T0001,S0001,validation_required,,,
+T0001,S0001,validation_required,,,pass
 T0002,,encoding_required,,,
 T0002,S0001,pending,,,
