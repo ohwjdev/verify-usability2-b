@@ -1,0 +1,156 @@
+{
+	"note": "Corrected layout boxes, in the page image's pixel space. The measure zones in score.mei are the measure boxes grown by a margin.",
+	"layoutModel": {
+		"name": "dvorak-ola",
+		"version": "2.0-2025-03-09"
+	},
+	"detected": "2026-12-23",
+	"pages": [
+		{
+			"image": "../img/01.png",
+			"measures": [
+				{
+					"ulx": 317,
+					"uly": 172,
+					"lrx": 879,
+					"lry": 685
+				},
+				{
+					"ulx": 877,
+					"uly": 171,
+					"lrx": 1341,
+					"lry": 686
+				},
+				{
+					"ulx": 1340,
+					"uly": 172,
+					"lrx": 1805,
+					"lry": 685
+				},
+				{
+					"ulx": 127,
+					"uly": 805,
+					"lrx": 692,
+					"lry": 1318
+				},
+				{
+					"ulx": 692,
+					"uly": 805,
+					"lrx": 1197,
+					"lry": 1319
+				},
+				{
+					"ulx": 1194,
+					"uly": 806,
+					"lrx": 1714,
+					"lry": 1320
+				},
+				{
+					"ulx": 127,
+					"uly": 1441,
+					"lrx": 740,
+					"lry": 1956
+				},
+				{
+					"ulx": 741,
+					"uly": 1441,
+					"lrx": 1290,
+					"lry": 1956
+				},
+				{
+					"ulx": 1288,
+					"uly": 1441,
+					"lrx": 1805,
+					"lry": 1956
+				},
+				{
+					"ulx": 127,
+					"uly": 2076,
+					"lrx": 377,
+					"lry": 2591
+				},
+				{
+					"ulx": 376,
+					"uly": 2080,
+					"lrx": 528,
+					"lry": 2590
+				},
+				{
+					"ulx": 528,
+					"uly": 2076,
+					"lrx": 662,
+					"lry": 2590
+				}
+			],
+			"staves": [],
+			"grandstaves": []
+		},
+		{
+			"image": "../img/02.png",
+			"measures": [
+				{
+					"ulx": 317,
+					"uly": 172,
+					"lrx": 895,
+					"lry": 686
+				},
+				{
+					"ulx": 895,
+					"uly": 172,
+					"lrx": 1350,
+					"lry": 686
+				},
+				{
+					"ulx": 1349,
+					"uly": 172,
+					"lrx": 1804,
+					"lry": 686
+				},
+				{
+					"ulx": 128,
+					"uly": 807,
+					"lrx": 611,
+					"lry": 1321
+				},
+				{
+					"ulx": 610,
+					"uly": 807,
+					"lrx": 1010,
+					"lry": 1320
+				},
+				{
+					"ulx": 1008,
+					"uly": 807,
+					"lrx": 1407,
+					"lry": 1320
+				},
+				{
+					"ulx": 1406,
+					"uly": 807,
+					"lrx": 1804,
+					"lry": 1321
+				},
+				{
+					"ulx": 128,
+					"uly": 1442,
+					"lrx": 460,
+					"lry": 1955
+				},
+				{
+					"ulx": 460,
+					"uly": 1442,
+					"lrx": 707,
+					"lry": 1955
+				},
+				{
+					"ulx": 705,
+					"uly": 1441,
+					"lrx": 957,
+					"lry": 1956
+				}
+			],
+			"staves": [],
+			"grandstaves": []
+		}
+	]
+}
