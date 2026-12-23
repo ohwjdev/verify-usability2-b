@@ -80,7 +80,15 @@
                <p xml:id="p-5">Correct the staff layout (P0003)</p>
             </changeDesc>
          </change>
-         <change n="6" isodate="2026-12-23">
+         <change xml:id="change-6" n="6" isodate="2026-12-23">
+            <respStmt xml:id="respStmt-8">
+               <persName xml:id="persName-9" auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc xml:id="changeDesc-6">
+               <p xml:id="p-6">Name the staves (P0004)</p>
+            </changeDesc>
+         </change>
+         <change n="7" isodate="2026-12-23">
             <respStmt>
                <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
             </respStmt>
