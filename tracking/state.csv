@@ -10,7 +10,7 @@ P0004,S0001,completed,,,pass|297915765|2026-12-23T21:36:26.962Z
 P0005,,encoding_required,,,
 P0005,S0001,pending,,,
 P0006,,validation_required,297915765,2026-12-23T21:38:06.209Z,
-P0006,S0001,validation_required,,,
+P0006,S0001,validation_required,,,pass
 T0001,,encoding_required,,,
 T0001,S0001,pending,,,
 T0002,,encoding_required,,,
