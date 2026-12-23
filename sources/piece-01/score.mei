@@ -104,6 +104,14 @@
                <p>Set the score definition (P0006)</p>
             </changeDesc>
          </change>
+         <change n="9" isodate="2026-12-23">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Set the repeats and endings (P0005)</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
@@ -235,7 +243,7 @@
                         <layer xml:id="measure-5-layer-4" n="1"/>
                      </staff>
                   </measure>
-                  <measure xml:id="measure-6" n="6" facs="#zone-1-6">
+                  <measure xml:id="measure-6" n="6" facs="#zone-1-6" right="dbl">
                      <staff xml:id="measure-6-staff-1" n="1">
                         <layer xml:id="measure-6-layer-1" n="1"/>
                      </staff>
@@ -322,7 +330,7 @@
                         <layer xml:id="measure-11-layer-4" n="1"/>
                      </staff>
                   </measure>
-                  <measure xml:id="measure-12" n="12" facs="#zone-1-12">
+                  <measure xml:id="measure-12" n="12" facs="#zone-1-12" right="end">
                      <staff xml:id="measure-12-staff-1" n="1">
                         <layer xml:id="measure-12-layer-1" n="1"/>
                      </staff>
@@ -493,7 +501,7 @@
                         <layer xml:id="measure-21-layer-4" n="1"/>
                      </staff>
                   </measure>
-                  <measure xml:id="measure-22" n="10" facs="#zone-2-10">
+                  <measure xml:id="measure-22" n="10" facs="#zone-2-10" right="end">
                      <staff xml:id="measure-22-staff-1" n="1">
                         <layer xml:id="measure-22-layer-1" n="1"/>
                      </staff>
